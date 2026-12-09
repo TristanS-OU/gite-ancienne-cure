@@ -1,0 +1,194 @@
+<!-- MAISON -->
+<section class="sec" id="maison" aria-labelledby="h-maison">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-maison">La maison</h2>
+      <p>Une maison de {{ANNEE_BATIE}} avec deux salons, deux salles à manger et {{CHAMBRES}} chambres, pour recevoir un groupe de {{CAPACITE}} personnes au plus.</p>
+    </div>
+    <div class="bento">
+      <figure class="card ph b-main">{{PIC:salon-canape|Grand salon avec canapés, tapis et lampe|(min-width:1080px) 58vw, 100vw}}</figure>
+      <div class="card b-text">
+        <h3>{{VILLE}}, dans le {{TERRITOIRE}}</h3>
+        <p>L'Ancienne Cure est une maison bâtie en {{ANNEE_BATIE}}, entourée de nature, à côté de l'église du village. Elle est chauffée toute l'année par un système écologique et équipée pour que les voyageurs s'organisent seuls : cuisine, buanderie, linge de lit et serviettes.</p>
+        <a class="btn btn-ghost" href="{{L:apropos}}" data-track="Voir-apropos" style="align-self:flex-start">À propos de la maison</a>
+      </div>
+      <div class="card b-stats">
+        <div class="stat"><strong>{{SURFACE}}</strong><span>m² d'espaces chaleureux</span></div>
+        <div class="stat"><strong>{{CAPACITE}}</strong><span>personnes au maximum</span></div>
+        <div class="stat"><strong>{{CHAMBRES}}</strong><span>chambres</span></div>
+        <div class="stat"><strong>{{SDB}}</strong><span>salles de bains</span></div>
+      </div>
+    </div>
+    <ul class="eq" aria-label="Équipements">
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 15c2 0 2-1.5 4.5-1.5S10 15 12 15s2.5-1.5 4.5-1.5S19 15 21 15M3 19c2 0 2-1.5 4.5-1.5S10 19 12 19s2.5-1.5 4.5-1.5S19 19 21 19M8 11V5a2 2 0 0 1 4 0"/></svg>Piscine chauffée</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11h16M6 11V5h12v6M5 11v8h14v-8M9 15h6"/></svg>Cuisine équipée</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21v-8M12 13c-4 0-6-3-6-6 4 0 6 2 6 6zM12 13c4 0 6-3 6-6-4 0-6 2-6 6z"/></svg>Jardin et terrasse</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></svg>Wifi gratuit</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 18V8m0 6h18v4M21 14v-3a3 3 0 0 0-3-3h-7v6"/></svg>Linge fourni</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="13" r="4"/></svg>Buanderie</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3"/><path d="M6 20c0-3.5 2.5-6 6-6s6 2.5 6 6"/></svg>Espace enfants</li>
+      <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 14c0-2 1.5-3 3-3m11 3c0-2-1.5-3-3-3M12 20c-3 0-5-2-5-4 0-2.5 2.5-4 5-4s5 1.5 5 4c0 2-2 4-5 4z"/></svg>Animaux bienvenus</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CHAMBRES -->
+<section class="sec sec-tight" id="chambres" aria-labelledby="h-chambres">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-chambres">Les chambres</h2>
+      <p>Huit chambres de deux à quatre couchages, avec des poutres, de la pierre ou un parquet ancien selon les pièces. Les salles d'eau sont privatives.</p>
+    </div>
+    {{ROOMS3_HTML}}
+    <p style="margin-top:24px"><a class="btn btn-ghost" href="{{L:chambres}}" data-track="Voir-chambres">Toutes les chambres</a></p>
+  </div>
+</section>
+
+<!-- PISCINE ET JARDIN -->
+<section class="sec sec-tight" id="piscine-jardin" aria-labelledby="h-piscine">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-piscine">Piscine et jardin</h2>
+      <p>La piscine est chauffée et ouverte {{PISCINE_OUVERTURE}}. Le jardin, arboré et calme, sert aux repas en plein air et aux jeux des enfants.</p>
+    </div>
+    <div class="area">
+      <div class="area-img">{{PIC:piscine|Piscine chauffée entourée d'une terrasse en bois et de transats|(min-width:1080px) 50vw, 100vw}}</div>
+      <div>
+        <h3>À l'extérieur</h3>
+        <ul class="dist">
+          <li><b>Piscine chauffée</b><span>{{PISCINE_DIM}}</span></li>
+          <li><b>Grand jardin arboré</b><span>calme, avec balançoire</span></li>
+          <li><b>Terrasse</b><span>tables, chaises et grande plancha</span></li>
+          <li><b>Étang pour la baignade</b><span>à 10 minutes</span></li>
+        </ul>
+        <p style="margin-top:20px"><a href="{{L:equipements}}">Piscine, jardin et équipements</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERIE -->
+<section class="sec" id="galerie" aria-labelledby="h-galerie">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-galerie">Photos</h2>
+      <p>Quelques pièces de la maison et de ses extérieurs.</p>
+    </div>
+    <div class="gal">
+      <figure class="g1">{{PIC:salon-canape|Coin salon avec canapés sombres, tapis et lampe|(min-width:1080px) 58vw, 100vw}}<figcaption>Salon</figcaption></figure>
+      <figure class="g2">{{PIC:grande-table|Très longue table dressée dans une salle voûtée en pierre|(min-width:1080px) 40vw, 100vw}}<figcaption>Grande table</figcaption></figure>
+      <figure class="g3">{{PIC:cuisine|Grande cuisine équipée avec table en bois|(min-width:1080px) 32vw, 50vw}}<figcaption>Cuisine</figcaption></figure>
+      <figure class="g4">{{PIC:jardin-table|Table de jardin avec parasol sous les arbres|(min-width:1080px) 32vw, 50vw}}<figcaption>Jardin</figcaption></figure>
+      <figure class="g5">{{PIC:espace-detente|Pièce de jeux avec bibliothèque de livres pour enfants|(min-width:1080px) 32vw, 50vw}}<figcaption>Salle de jeux</figcaption></figure>
+      <figure class="g6">{{PIC:salle-a-manger|Salle à manger avec table, lustres et rideaux rouges|(min-width:1080px) 40vw, 100vw}}<figcaption>Salle à manger</figcaption></figure>
+      <figure class="g7">{{PIC:coin-repas|Coin repas avec table dressée, fauteuil rouge et pierre apparente|(min-width:1080px) 58vw, 100vw}}<figcaption>Coin repas</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- RÉSERVER -->
+<section class="sec dark" id="reserver" aria-labelledby="h-reserver">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-reserver">Réserver</h2>
+      <p>Les réservations passent par Airbnb et Abritel, qui affichent les disponibilités, le prix du séjour et les conditions.</p>
+    </div>
+    <div class="dark-cta">
+      <p>Pour une question avant de réserver : groupe, animaux, enfants ou accès, le propriétaire répond par téléphone ou par message.</p>
+      <div class="cta-row"><a class="btn btn-accent" href="{{AIRBNB_URL}}" rel="noopener" target="_blank" data-track="Reserver-Airbnb">Airbnb</a><a class="btn btn-white" href="{{ABRITEL_URL}}" rel="noopener" target="_blank" data-track="Reserver-Abritel">Abritel</a><a class="btn btn-ghost-inv" href="#contact" data-track="Question">Poser une question</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- HÔTES -->
+<section class="sec sec-tight" id="hotes" aria-labelledby="h-hotes">
+  <div class="wrap">
+    <div class="host">
+      <div class="avatar" aria-hidden="true">{{HOTE_INITIALE}}</div>
+      <div>
+        <h2 id="h-hotes">Les hôtes</h2>
+        <p>Le gîte est tenu par {{HOTE}}, qui accueille les voyageurs avec {{HOTE2}}. Il est Superhôte sur Airbnb et hôte sur la plateforme depuis 11 ans.</p>
+        <p>Pour une question sur le groupe, la piscine, les animaux ou les environs, il est possible de les joindre avant de réserver.</p>
+        <a class="btn btn-ghost" href="tel:{{TEL_INTL}}" data-track="Appel-hote">Appeler au {{TEL}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AVIS -->
+<section class="sec sec-tight" id="avis" aria-labelledby="h-avis">
+  <div class="wrap">
+    <div class="rev-head">
+      <h2 id="h-avis">Avis des voyageurs</h2>
+      <div class="rev-tools">
+        <span class="rev-note">Airbnb {{NOTE_AIRBNB}} sur 5 ({{NB_AIRBNB}} avis) · Abritel {{NOTE_ABRITEL}} sur 10 ({{NB_ABRITEL}} avis)</span>
+        <button class="rev-pause" type="button" aria-pressed="false" data-pause="Mettre en pause" data-play="Reprendre le défilement">Mettre en pause</button>
+      </div>
+    </div>
+  </div>
+  <div class="reviews" role="region" aria-label="Avis des voyageurs, défilement automatique">
+    <div class="rev-track">{{REVIEWS_HTML}}</div>
+  </div>
+  <div class="wrap">
+    <p class="rev-source">Extraits d'avis publiés sur les annonces du gîte, sur <a href="{{AIRBNB_URL}}" rel="noopener" target="_blank">Airbnb</a> / <a href="{{ABRITEL_URL}}" rel="noopener" target="_blank">Abritel</a>.</p>
+  </div>
+</section>
+
+<!-- ALENTOURS -->
+<section class="sec sec-tight" id="alentours" aria-labelledby="h-alentours">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-alentours">Autour du gîte</h2>
+      <p>Un étang pour se baigner, des randonnées, des fermes et des marchés dans les villages et les villes voisines.</p>
+    </div>
+    <div class="area">
+      <div class="area-img">{{PIC:jardin-vert|Pelouse et arbres du jardin sous un ciel nuageux|(min-width:1080px) 50vw, 100vw}}</div>
+      <div>
+        <h3>Distances</h3>
+        <p>Temps indicatifs en voiture depuis le gîte.</p>
+        <ul class="dist">{{DIST_HTML}}</ul>
+        <p style="margin-top:20px"><a href="{{L:alentours}}">Randonnées, marchés et sites à visiter</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec sec-tight" id="questions" aria-labelledby="h-faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2 id="h-faq">Questions fréquentes</h2>
+      <p>Pour toute autre question, le propriétaire répond par téléphone ou par message.</p>
+    </div>
+    <div class="faq">{{FAQ_HTML}}</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec sec-tight" id="contact" aria-labelledby="h-contact">
+  <div class="wrap contact">
+    <div>
+      <h2 id="h-contact">Contact</h2>
+      <p class="lead">Ce formulaire sert à poser une question. Les réservations se font sur Airbnb ou Abritel.</p>
+      <address class="nap">
+        <strong>{{NOM}}</strong>
+        <span>{{ADRESSE}}</span>
+        <a href="tel:{{TEL_INTL}}" data-track="Appel">{{TEL}}</a>
+        <a href="mailto:{{EMAIL}}" data-track="Email">{{EMAIL}}</a>
+      </address>
+      {{MAP_HTML}}
+    </div>
+    <form class="form" id="contact-form" novalidate data-err="Renseignez ce champ pour continuer :" data-ok="Question prête à être envoyée. Dans la version finale, les propriétaires la reçoivent par email.">
+      <div class="field"><label for="f-in">Arrivée envisagée (facultatif)</label><input id="f-in" name="arrivee" type="date"></div>
+      <div class="field"><label for="f-out">Départ envisagé (facultatif)</label><input id="f-out" name="depart" type="date"></div>
+      <div class="field full"><label for="f-n">Nombre de personnes</label><select id="f-n" name="personnes"><option>Moins de 8</option><option>De 8 à 12</option><option selected>De 13 à 15</option></select></div>
+      <div class="field full"><label for="f-nom">Nom</label><input id="f-nom" name="nom" type="text" autocomplete="name" required></div>
+      <div class="field"><label for="f-mail">Email</label><input id="f-mail" name="email" type="email" autocomplete="email" required></div>
+      <div class="field"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" autocomplete="tel"></div>
+      <div class="field full"><label for="f-msg">Votre question</label><textarea id="f-msg" name="message" required></textarea></div>
+      <button class="btn btn-accent" type="submit">Envoyer ma question</button>
+      <p class="status" id="status" role="status" aria-live="polite"></p>
+      <p class="note">Ce formulaire sert à poser une question, pas à réserver. Vos informations servent uniquement à vous répondre. <a href="{{L:mentions}}">Mentions légales</a>.</p>
+    </form>
+  </div>
+</section>
